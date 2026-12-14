@@ -1,7 +1,7 @@
 {
-  "version": "0.1.12.0",
-  "url": "https://github.com/Keyrrin1001/delopad-releases/releases/download/windows-v0.1.12/Delopad-Setup-0.1.12.exe",
-  "size": 2665652,
-  "sha256": "c0a3e29a78a69128a504d341816c9cbc24e25fbb534bf8d91991c6be9b69c46b",
-  "notes": "При первом подключении Google Диска Делопад получает настройки клиента с GitHub и открывает вход в Google. Выбирать JSON вручную больше не нужно. Существующее подключение сохраняется. Локальные задачи работают без входа."
+  "version": "0.1.13.0",
+  "url": "https://github.com/Keyrrin1001/delopad-releases/releases/download/windows-v0.1.13/Delopad-Setup-0.1.13.exe",
+  "size": 2666249,
+  "sha256": "ef35ea64b86d2c923b57e2a92bad96a49ae15e859cdb030c73543c1dae67aeff",
+  "notes": "В разделе «Ещё приложения» можно открыть, скопировать ссылку или скачать Игровоз для Windows и Android и Делопад для Android. Выберите место сохранения. Файлы проверяются и не запускаются автоматически."
 }
