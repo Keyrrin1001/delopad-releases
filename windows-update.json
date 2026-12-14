@@ -1,7 +1,7 @@
 {
-  "version": "0.1.11.0",
-  "url": "https://github.com/Keyrrin1001/delopad-releases/releases/download/windows-v0.1.11/Delopad-Setup-0.1.11.exe",
-  "size": 2662818,
-  "sha256": "44aed54401af78015bd43cf4d44d4606e79f72fedaadf83340faf7b69c4e71e1",
-  "notes": "Настройте уведомления и будильники заранее, на свои даты, накануне и при просрочке. Для обмена расписанием обновите Делопад на Android до 0.9.9. Предварительный просмотр показывает изменения по задачам. Текст читается стрелками, Tab переводит к кнопкам, Escape отменяет обмен."
+  "version": "0.1.12.0",
+  "url": "https://github.com/Keyrrin1001/delopad-releases/releases/download/windows-v0.1.12/Delopad-Setup-0.1.12.exe",
+  "size": 2665652,
+  "sha256": "c0a3e29a78a69128a504d341816c9cbc24e25fbb534bf8d91991c6be9b69c46b",
+  "notes": "При первом подключении Google Диска Делопад получает настройки клиента с GitHub и открывает вход в Google. Выбирать JSON вручную больше не нужно. Существующее подключение сохраняется. Локальные задачи работают без входа."
 }
